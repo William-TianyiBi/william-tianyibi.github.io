@@ -1,7 +1,7 @@
 {% assign item = include.item %}
 <div class="d-none d-md-block">
     <div class="row no-gutters {% unless include.hide_bottom_border %}border-bottom{% endunless %} border-gray">
-        <div class="col-md-3 col-xl-2 mb-md-0 p-md-3">
+        <div class="col-md-4 col-xl-3 mb-md-0 p-md-3">
             {%- if item.cover_video -%}
             <video class="w-100 rounded-sm" autoplay muted loop playsinline preload="metadata" style="aspect-ratio: 3 / 2; object-fit: cover;">
                 <source src="{{ item.cover_video }}" type="video/mp4">
@@ -12,7 +12,7 @@
             <div class="w-100 rounded-sm d-flex align-items-center justify-content-center text-muted" style="height: 120px; background: #f4f6f8;">No cover image</div>
             {%- endif -%}
         </div>
-        <div class="col-md-9 col-xl-10 p-3 pl-md-0">
+        <div class="col-md-8 col-xl-9 p-3 pl-md-0">
             <h5 class="mt-0 mb-1 font-weight-normal">{% if item.project_link %}<a target="_blank" rel="noopener" href="{{ item.project_link }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h5>
             <p class="mt-0 mb-0 small">{% include widgets/author_list.html authors=item.authors %}</p>
             <p class="mt-0 mb-0 small">{{item.pub_pre}}<i>{{ item.pub }}</i>{{ item.pub_post }} {{ item.pub_date }} {{ item.pub_last }} <span data-semantic-scholar-id="{{ item.semantic_scholar_id }}"></span></p>
