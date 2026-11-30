@@ -4,6 +4,8 @@ date:           2025-08-01 00:01:00 +0800
 selected:       true
 cover:          /assets/images/projects/spark_hand_main.png
 cover_video:    /assets/videos/spark_hand_demo.mp4
+cover_video_width: 960
+cover_video_height: 720
 cover_video_poster: /assets/images/projects/opt/spark_hand_demo_poster.jpg
 pub:            "2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2025)"
 pub_date:       "2025"

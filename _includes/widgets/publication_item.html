@@ -1,85 +1,45 @@
 {% assign item = include.item %}
-<div class="d-none d-md-block">
-    <div class="row no-gutters {% unless include.hide_bottom_border %}border-bottom{% endunless %} border-gray">
-        <div class="col-md-4 col-xl-3 mb-md-0 p-md-3">
-            {%- if item.cover_video -%}
-            <video class="w-100 rounded-sm" autoplay muted loop playsinline preload="metadata"
-                   {% if item.cover_video_poster %}poster="{{ item.cover_video_poster | relative_url }}"{% endif %}
-                   style="aspect-ratio: 3 / 2; object-fit: cover;">
-                <source src="{{ item.cover_video | relative_url }}" type="video/mp4">
-            </video>
-            {%- elsif item.cover -%}
-            <img data-src="{{ item.cover | relative_url }}" alt="{{ item.title }}" class="lazy w-100 rounded-sm" src="{{ '/assets/images/empty_300x200.png' | relative_url }}" style="aspect-ratio: 3 / 2; object-fit: cover;">
-            {%- else -%}
-            <div class="w-100 rounded-sm d-flex align-items-center justify-content-center text-muted" style="height: 120px; background: #f4f6f8;">No cover image</div>
-            {%- endif -%}
+{% assign media_version = site.time | date: '%Y%m%d%H%M%S' %}
+<article class="publication-item{% unless include.hide_bottom_border %} publication-item-bordered{% endunless %}">
+    <div class="publication-media">
+        {% if item.cover_video %}
+        <video class="publication-preview" autoplay muted loop playsinline preload="metadata"
+               width="{{ item.cover_video_width | default: 960 }}" height="{{ item.cover_video_height | default: 540 }}"
+               {% if item.cover_video_poster %}poster="{{ item.cover_video_poster | relative_url }}?v={{ media_version }}"{% endif %}
+               tabindex="0" aria-label="Video preview: {{ item.title | escape }}. Click or press Enter to pause or resume."
+               title="Click to pause or resume">
+            <source src="{{ item.cover_video | relative_url }}?v={{ media_version }}" type="video/mp4">
+            {% if item.project_link %}<a href="{{ item.project_link }}" target="_blank" rel="noopener noreferrer">Watch the project demo</a>{% endif %}
+        </video>
+        {% elsif item.cover %}
+        <img src="{{ item.cover | relative_url }}" alt="{{ item.title | escape }}" class="publication-image" loading="lazy" decoding="async">
+        {% endif %}
+    </div>
+    <div class="publication-content">
+        <h3 class="publication-title">
+            {% if item.project_link %}<a href="{{ item.project_link }}" target="_blank" rel="noopener noreferrer">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}
+        </h3>
+        <div class="publication-authors">{% include widgets/author_list.html authors=item.authors %}</div>
+        <div class="publication-venue">
+            {{ item.pub_pre }}<i>{{ item.pub }}</i>{{ item.pub_post }}{% if item.pub_date %}{% unless item.pub contains item.pub_date %} <span class="publication-date">{{ item.pub_date }}</span>{% endunless %}{% endif %}
+            {{ item.pub_last }} <span data-semantic-scholar-id="{{ item.semantic_scholar_id }}"></span>
         </div>
-        <div class="col-md-8 col-xl-9 p-3 pl-md-0">
-            <h5 class="mt-0 mb-1 font-weight-normal">{% if item.project_link %}<a target="_blank" rel="noopener" href="{{ item.project_link }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h5>
-            <p class="mt-0 mb-0 small">{% include widgets/author_list.html authors=item.authors %}</p>
-            <p class="mt-0 mb-0 small">{{item.pub_pre}}<i>{{ item.pub }}</i>{{ item.pub_post }} {{ item.pub_date }} {{ item.pub_last }} <span data-semantic-scholar-id="{{ item.semantic_scholar_id }}"></span></p>
-            {% if item.abstract and item.abstract != "" %}<p class="mt-0 mb-0 small text-muted">{{ item.abstract }}</p>{% endif %}
-            
-            <p class="small pb-0 mb-0 lh-125 text-muted abstract-links">
-                {% for link in item.links %}
+        <nav class="publication-links" aria-label="Resources for {{ item.title | escape }}">
+            {% if item.project_link %}<a class="publication-link" href="{{ item.project_link }}" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a>{% endif %}
+            {% for link in item.links %}
                 {% if link[1].url %}
-                <a target="{{ link[1]['target'] }}" href="{{ link[1]['url'] }}">[{{ link[0] }}]</a>
+                <a class="publication-link" href="{{ link[1]['url'] }}" target="{{ link[1]['target'] | default: '_blank' }}" rel="noopener noreferrer">{{ link[0] }}</a>
                 {% else %}
-                <a target="_blank" href="{{ link[1] }}">[{{ link[0] }}]</a>
+                <a class="publication-link" href="{{ link[1] }}" target="_blank" rel="noopener noreferrer">{{ link[0] }}</a>
                 {% endif %}
-                {% endfor %}
-                {% if item.badges %}
-                    {% for badge in item.badges %}
-                        {% if badge.text %}
-                        <span class="badge badge-pill badge-publication badge-{{ badge.style | default: 'secondary' }}">{{ badge.text }}</span>
-                        {% else %}
-                        <span class="badge badge-pill badge-publication badge-secondary">{{ badge }}</span>
-                        {% endif %}
-                    {% endfor %}
-                {% endif %}
-            </p>
-
+            {% endfor %}
+        </nav>
+        {% if item.badges %}
+        <div class="publication-tags" aria-label="Research topics">
+            {% for badge in item.badges %}
+                {% if badge.text %}<span class="publication-tag publication-tag-{{ badge.style | default: 'secondary' }}">{{ badge.text }}</span>{% else %}<span class="publication-tag">{{ badge }}</span>{% endif %}
+            {% endfor %}
         </div>
+        {% endif %}
     </div>
-</div>
-
-<div class="row no-gutters d-md-none {% unless include.hide_bottom_border %}border-bottom{% endunless %} border-gray {% if include.first %}rounded-xl-top{% endif %} {% if include.last %}rounded-xl-bottom{% endif %} {% if item.cover %}lazy{% endif %}" {% if item.cover %}data-src="{{ item.cover | relative_url }}"{% endif %}>
-    <div class="w-100 {% if include.first %}rounded-xl-top{% endif %} {% if include.last %}rounded-xl-bottom{% endif %}" style="background-color: rgba(255,255,255,0.9);">
-        <div class="d-flex align-items-start flex-column py-3 px-4">
-            {% if item.cover_video %}
-            <video class="w-100 mb-3 rounded-sm" autoplay muted loop playsinline preload="metadata"
-                   {% if item.cover_video_poster %}poster="{{ item.cover_video_poster | relative_url }}"{% endif %}
-                   style="aspect-ratio: 3 / 2; object-fit: cover;">
-                <source src="{{ item.cover_video | relative_url }}" type="video/mp4">
-            </video>
-            {% endif %}
-            <div class="mb-auto"></div>
-            <div>
-                <h5 class="mt-0 mb-1 font-weight-normal">{% if item.project_link %}<a target="_blank" rel="noopener" href="{{ item.project_link }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h5>
-                <p class="mt-0 mb-0 small">{% include widgets/author_list.html authors=item.authors %}</p>
-                <p class="mt-0 mb-0 small">{{item.pub_pre}}<i>{{ item.pub }}</i>{{ item.pub_post }} {{ item.pub_date }} {{ item.pub_last }} <span data-semantic-scholar-id="{{ item.semantic_scholar_id }}"></span></p>
-                {% if item.abstract and item.abstract != "" %}<p class="mt-0 mb-0 small text-muted">{{ item.abstract }}</p>{% endif %}
-                
-                <p class="small pb-0 mb-0 lh-125 text-muted abstract-links">
-                    {% for link in item.links %}
-                    {% if link[1].url %}
-                    <a target="{{ link[1]['target'] }}" href="{{ link[1]['url'] }}">[{{ link[0] }}]</a>
-                    {% else %}
-                    <a target="_blank" href="{{ link[1] }}">[{{ link[0] }}]</a>
-                    {% endif %}
-                    {% endfor %}
-                    {% if item.badges %}
-                        {% for badge in item.badges %}
-                            {% if badge.text %}
-                            <span class="badge badge-pill badge-publication badge-{{ badge.style | default: 'secondary' }}">{{ badge.text }}</span>
-                            {% else %}
-                            <span class="badge badge-pill badge-publication badge-secondary">{{ badge }}</span>
-                            {% endif %}
-                        {% endfor %}
-                    {% endif %}
-                </p>
-            </div>
-        </div>
-    </div>
-
-</div>
+</article>

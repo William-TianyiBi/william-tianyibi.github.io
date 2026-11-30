@@ -30,6 +30,8 @@ authors:
 - Junjie Lai
 project_link: https://tacinf.github.io/
 cover_video: /assets/videos/tacinf.mp4
+cover_video_width: 960
+cover_video_height: 540
 cover_video_poster: /assets/images/projects/opt/tacinf_poster.jpg
 links:
   Paper: https://arxiv.org/abs/2611.29240
