@@ -5,12 +5,7 @@ selected:       true
 pub:            "NVIDIA Technical Report"
 pub_date:       "2026"
 pub_last:       ''
-abstract: >-
-  Force-aware manipulation requires robots to infer appropriate interaction forces from task context and
-  tactile feedback. We present Tacinf, a low-cost, modular infrastructure that enables policies to predict
-  robot actions and fingertip forces from task language, vision, and touch. It integrates simulation data
-  synthesis and tactile benchmarking, vision-tactile-language-action policy learning, handheld data collection,
-  and task-aligned sim-to-real evaluation into one open-source workflow.
+abstract:       ''
 authors:
 - Qiwei Wu*
 - Xiangyu Chen*

@@ -8,10 +8,7 @@ cover_video_poster: /assets/images/projects/opt/spark_hand_demo_poster.jpg
 pub:            "2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2025)"
 pub_date:       "2025"
 pub_last:       '<span class="badge badge-info">Conference</span> <span class="badge badge-warning">CCF-C</span>'
-abstract: >-
-  We propose SPARK Hand, an underactuated morphologically intelligent robotic hand that
-  uses kinematic constraints to passively switch between pinching and scooping, enabling
-  robust vertical passive grasping in contact-rich and environmentally constrained settings.
+abstract:       ''
 authors:
 - Jiaqi Yin
 - Tianyi Bi
