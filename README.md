@@ -10,6 +10,9 @@
 
 A GitHub Pages (Jekyll) template for personal academic website. Click [here](https://luost.me/academic-homepage/) to see the demo.
 
+> **Personal fork.** See [REPOSITORY.md](REPOSITORY.md) for this site's directory layout,
+> asset naming rules and housekeeping conventions.
+
 ## User Community
 
 [🏡](https://luost.me/)

@@ -5,7 +5,14 @@ date: 2025-09-01 00:01:00 +0800
 group: Research
 ---
 <div>
-  <img data-src="{{ '/assets/images/projects_opt/spark_hand_main.webp' | relative_url }}" class="lazy w-100 rounded-xl-top" src="{{ '/assets/images/empty_300x200.png' | relative_url }}">
+  <div class="publication-video-wrap rounded-xl-top">
+    <video class="w-100 rounded-xl-top" controls preload="none" playsinline
+           poster="{{ '/assets/images/projects/opt/spark_hand_demo_poster.jpg' | relative_url }}"
+           style="aspect-ratio: 3 / 2; object-fit: cover;">
+      <source src="{{ '/assets/videos/spark_hand_demo.mp4' | relative_url }}" type="video/mp4">
+    </video>
+    <div class="play-badge"><i class="fas fa-play"></i></div>
+  </div>
   <div class="card-body">
     <h5 class="card-title">SPARK Hand</h5>
     <p class="card-text">Underactuated scooping-pinching adaptive hand with Kempe mechanism; published at IROS 2025.</p>
