@@ -124,7 +124,7 @@ div.lazy {
 /* One responsive publication card; previews retain their original aspect ratio. */
 .publication-item {
     display: grid;
-    grid-template-columns: minmax(260px, 1.12fr) minmax(0, 1.88fr);
+    grid-template-columns: minmax(190px, 0.88fr) minmax(0, 2.12fr);
     align-items: center;
     gap: 22px;
     padding: 22px;
