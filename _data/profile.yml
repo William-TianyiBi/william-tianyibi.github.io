@@ -16,24 +16,20 @@ short_bio_text_justify: false
 short_bio: >-
   <p>
     I am a final-year Robotics undergraduate at Southern University of Science and Technology
-    (SUSTech), Shenzhen, China (B.Eng., expected June 2027). My work sits where mechanism
-    design, teleoperation, and learning-based control meet. I care about one pipeline: turning
-    human demonstrations into behaviour that survives on a real robot — from the hand that
+    (SUSTech), Shenzhen, China (B.Eng., expected June 2027). I work on the pipeline that turns
+    human demonstrations into behaviour that holds up on a real robot — from the hand that
     touches the world to the body that moves through it.
   </p>
   <p>
-    Along that line I co-authored SPARK Hand (IROS 2025), an underactuated hand that switches
-    passively between pinching and scooping, where I worked on the kinematics, simulation, and
-    real-robot experiments. I contribute to Tacinf, a unified tactile infrastructure for robot
-    manipulation, building the handheld teleoperation setup and collecting demonstrations for
-    policy training. At Ola Dimensions I work on motion retargeting and multi-source data
-    pipelines for a humanoid whole-body control stack. I also won the undergraduate track of the
+    I co-authored SPARK Hand (IROS 2025), where I worked on the kinematics, simulation, and
+    real-robot experiments. I contribute to Tacinf, building the handheld teleoperation setup and
+    collecting demonstrations for policy training. At Ola Dimensions I work on motion retargeting
+    and data pipelines for humanoid whole-body control. I also won the undergraduate track of the
     2025 ASME Student Mechanism and Robot Design Competition.
   </p>
   <p>
-    I am currently applying to PhD programs for Fall 2027, and I am looking for a group where I can
-    own a problem end-to-end — most likely dexterous manipulation, visuo-tactile learning, or humanoid
-    motion.
+    I am applying to PhD programs for Fall 2027, in dexterous manipulation, visuo-tactile learning,
+    or humanoid motion.
   </p>
 
 portrait_url: /assets/images/photos/portrait.jpg
