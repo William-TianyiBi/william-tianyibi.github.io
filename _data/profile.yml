@@ -16,20 +16,20 @@ short_bio_text_justify: false
 short_bio: >-
   <p>
     I am a final-year Robotics undergraduate at Southern University of Science and Technology
-    (SUSTech), Shenzhen, China (B.Eng., expected June 2027). I work on the pipeline that turns
-    human demonstrations into behaviour that holds up on a real robot — from the hand that
-    touches the world to the body that moves through it.
+    (SUSTech), where I worked with Prof. Hong Zhang, and a research assistant with Prof. Haoang Li
+    at HKUST(GZ). My research follows one pipeline: turning human demonstrations into behaviour that
+    holds up on a real robot.
   </p>
   <p>
-    I co-authored SPARK Hand (IROS 2025), where I worked on the kinematics, simulation, and
-    real-robot experiments. I contribute to Tacinf, building the handheld teleoperation setup and
-    collecting demonstrations for policy training. At Ola Dimensions I work on motion retargeting
-    and data pipelines for humanoid whole-body control. I also won the undergraduate track of the
-    2025 ASME Student Mechanism and Robot Design Competition.
+    I co-authored SPARK Hand (IROS 2025), working on the kinematics, simulation, and real-robot
+    experiments. I contribute to Tacinf, where I built the handheld teleoperation setup and collected
+    demonstrations for policy training. At Ola Dimensions I work on motion retargeting and data
+    pipelines for humanoid whole-body control. I also won the undergraduate track of the 2025 ASME
+    Student Mechanism and Robot Design Competition.
   </p>
   <p>
-    I am applying to PhD programs for Fall 2027, in dexterous manipulation, visuo-tactile learning,
-    or humanoid motion.
+    My research interests are dexterous manipulation, visuo-tactile learning, and humanoid motion
+    control. I am applying for Fall 2027 PhD positions.
   </p>
 
 portrait_url: /assets/images/photos/portrait.jpg
