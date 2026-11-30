@@ -5,6 +5,7 @@ navbar_name: "Tianyi Bi"
 positions:
 - name: B.Eng. Student in Robotics
 - name: Southern University of Science and Technology (SUSTech)
+- name: PhD Applicant, Fall 2027
 
 email: "bity2023@mail.sustech.edu.cn"
 cv_link: /assets/docs/cv/TIANYI_BI_CV_Robotics.pdf
@@ -14,19 +15,25 @@ gscholar: "https://scholar.google.com/citations?hl=zh-CN&user=StrcZkEAAAAJ&view_
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    I am a Robotics undergraduate at Southern University of Science and Technology (SUSTech),
-    Shenzhen, China (B.Eng., expected June 2027). My research interests include embodied AI,
-    robot manipulation, and learning-based control.
+    I am a final-year Robotics undergraduate at Southern University of Science and Technology
+    (SUSTech), Shenzhen, China (B.Eng., expected June 2027). My work sits where mechanism
+    design, teleoperation, and learning-based control meet. I care about one pipeline: turning
+    human demonstrations into behaviour that survives on a real robot — from the hand that
+    touches the world to the body that moves through it.
   </p>
   <p>
-    My research experience includes UMI gripper teleoperation and demonstration collection for
-    robot policy training, visuo-tactile manipulation in simulation, and mechanism-driven hand
-    design through SPARK Hand. At Ola Dimensions, I work on GMR and RL pretraining for System 0
-    motion control and contribute to model evaluation.
+    Along that line I co-authored SPARK Hand (IROS 2025), an underactuated hand that switches
+    passively between pinching and scooping, where I worked on the kinematics, simulation, and
+    real-robot experiments. I contribute to Tacinf, a unified tactile infrastructure for robot
+    manipulation, building the handheld teleoperation setup and collecting demonstrations for
+    policy training. At Ola Dimensions I work on motion retargeting and multi-source data
+    pipelines for a humanoid whole-body control stack. I also won the undergraduate track of the
+    2025 ASME Student Mechanism and Robot Design Competition.
   </p>
   <p>
-    I co-authored an IROS 2025 paper on SPARK Hand and won first place in the undergraduate
-    track of the 2025 ASME Student Mechanism and Robot Design Competition.
+    I am currently applying to PhD programs for Fall 2027, and I am looking for a group where I can
+    own a problem end-to-end — most likely dexterous manipulation, visuo-tactile learning, or humanoid
+    motion.
   </p>
 
 portrait_url: /assets/images/photos/portrait.jpg
@@ -45,16 +52,19 @@ experience:
   logo: /assets/images/badges/hkust_logo_transparent.png
   location: Guangzhou, China
   position: Research Assistant
+  dept: Advisor - Prof. Haoang Li
   date: Apr. 2026 - Present
 - name: SUSTech
   logo: /assets/images/badges/sustech_orange.png
   location: Shenzhen, China
   position: Undergraduate Research Student
+  dept: Advisor - Prof. Hong Zhang
   date: Nov. 2025 - Apr. 2026
 - name: X-Institute, Tsinghua University
   logo: /assets/images/badges/tsinghua_university.png
   location: Shenzhen, China
   position: Research Intern
+  dept: Advisor - Prof. Wenzeng Zhang
   date: Oct. 2024 - May. 2025
 
 internships:
@@ -63,4 +73,5 @@ internships:
   logo_height: 18px
   location: Shenzhen, China
   position: Embodied AI Algorithm Intern
+  dept: Whole-Body Intelligence
   date: Sep. 1, 2026 - Present
