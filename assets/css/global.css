@@ -145,6 +145,17 @@ div.lazy {
     -webkit-mask-image: -webkit-radial-gradient(white, black);
 }
 
+/* Both previews share one 16:9 frame so the two cards line up exactly.
+   A 4:3 clip keeps its full frame here instead of being cropped. */
+.publication-media-video {
+    aspect-ratio: 16 / 9;
+    background: #10151b;
+}
+
+.publication-media-video .publication-preview {
+    height: 100%;
+}
+
 .publication-preview,
 .publication-image {
     display: block;

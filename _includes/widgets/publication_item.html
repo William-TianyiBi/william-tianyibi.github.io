@@ -1,7 +1,7 @@
 {% assign item = include.item %}
 {% assign media_version = site.time | date: '%Y%m%d%H%M%S' %}
 <article class="publication-item{% unless include.hide_bottom_border %} publication-item-bordered{% endunless %}">
-    <div class="publication-media">
+    <div class="publication-media{% if item.cover_video %} publication-media-video{% endif %}">
         {% if item.cover_video %}
         <video class="publication-preview" autoplay muted loop playsinline preload="metadata"
                width="{{ item.cover_video_width | default: 960 }}" height="{{ item.cover_video_height | default: 540 }}"
